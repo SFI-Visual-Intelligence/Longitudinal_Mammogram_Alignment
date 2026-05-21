@@ -1,3 +1,5 @@
+Paper: Reconsidering Explicit Longitudinal Mammography Alignment for Enhanced Breast Cancer Risk Prediction ([Link](https://api.nva.unit.no/publication/019986309df2-e8b66340-e972-46e5-aedf-713647de3260))
+
 # Reconsidering Explicit Longitudinal Mammography Alignment for Enhanced Breast Cancer Risk Prediction
 This is the code for our MICCAI 2025 paper. For more details, please refer to our paper. Preprint available at: https://arxiv.org/abs/2506.19363
 
